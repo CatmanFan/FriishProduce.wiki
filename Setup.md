@@ -11,6 +11,6 @@ For this application and its third-party components to work correctly, you must 
 
 Additionally, you will also need to supply WAD files that can be stored within the applications's bases folder.
 
-Once you have installed the relevant frameworks and components listed, open FriishProduce and select a platform. On the next page, click the "+" button and search for a WAD. If it is supported by the current version of the database (check the "{FriishProduce folder}/bases/database.xml" for what is currently available), then the WAD file will be copied to the bases folder.
-
+Once you have installed the relevant frameworks and components listed, open FriishProduce and select a platform. On the next page, click the "+" button and search for a WAD. If it is supported by the current version of the database (check "{FriishProduce folder}/bases/database.xml" for what is currently available), then the WAD file will be copied to the bases folder.
+<hr>
 Proceed to **[Injection](https://github.com/CatmanFan/FriishProduce/wiki/Injection/)**
