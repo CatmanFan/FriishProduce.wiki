@@ -10,3 +10,5 @@ The following rereleases use a special form of ROM compression, known as "ROMC":
 * The Legend of Zelda: Majora's Mask
 
 For these titles, FriishProduce will use the bundled "romc.exe" application to compress the original ROM. The emulator ROM, within the WAD, is stored as "romc" (not "rom") within the content5 folder.
+<hr>
+Back to '''[[Injection]]'''
