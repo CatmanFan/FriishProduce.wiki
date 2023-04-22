@@ -1,6 +1,0 @@
-The following discusses how ROM injection and compatibility is handled for each platform.
-* [[2. Injection/NES|NES/Famicom]]
-* [[2. Injection/SNES|SNES/Super Famicom]]
-* [[2. Injection/Nintendo 64|Nintendo 64]]
-
-Proceed to '''[[3. Creating WAD|Creating WAD]]'''
