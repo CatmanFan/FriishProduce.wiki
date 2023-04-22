@@ -5,8 +5,8 @@ The ROM will be byteswapped via UCON64 to .z64 format first, to avoid any proble
 
 ===ROMC===
 The following rereleases use a special form of ROM compression, known as "ROMC":
-** ''Mario Golf''
-** ''Bomberman Hero''
-** ''The Legend of Zelda: Majora's Mask''
+* Mario Golf
+* Bomberman Hero
+* The Legend of Zelda: Majora's Mask
 
 For these titles, FriishProduce will use the bundled "romc.exe" application to compress the original ROM. The emulator ROM, within the WAD, is stored as "romc" (not "rom") within the content5 folder.
