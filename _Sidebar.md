@@ -1,8 +1,0 @@
-* [[Home]]
-* [[Setup]]
-* [[Injection]]
-  * [[NES]]
-  * [[SNES]]
-  * [[Nintendo 64]]
-  * [[SMS and GEN-MD]]
-* [[Creating a WAD]]
