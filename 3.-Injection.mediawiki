@@ -1,0 +1,4 @@
+The following discusses how ROM injection and compatibility is handled for each platform.
+* [[3. Injection/NES|NES/Famicom]]
+* [[3. Injection/SNES|SNES/Super Famicom]]
+* [[3. Injection/Nintendo 64|Nintendo 64]]
