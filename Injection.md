@@ -26,7 +26,7 @@ Mario's Super Picross can additionally support ROMs at least 4 MB in size.
 - [x] Custom Robo V2 (JPN) - dark filter by default
 - [x] Mario Golf (USA; EUR)
 - [x] Mario Kart 64 (USA)
-- [ ] Ogre Battle 64: Person of Lordly Caliber (USA; EUR/PAL60)
+- [x] Ogre Battle 64: Person of Lordly Caliber (USA; EUR/PAL60)
 - [ ] Sin and Punishment (USA; EUR/PAL60)
 - [x] Star Fox 64/Lylat Wars (USA; EUR) - dark filter by default
 - [x] Super Mario 64 (USA)
