@@ -5,7 +5,7 @@ The following subarticles discuss how ROM injection and compatibility is handled
 * [[Injection: N64|Nintendo 64]]
 
 ==Supported bases==
-Due to variance between emulator revisions used in original titles, this application only supports a few bases. What is currently supported as of the forthcoming next public release:
+Due to variance between emulator revisions used in original titles, this application only supports certain selected bases. The following channels are supported as of the forthcoming next public release:
 * '''NES:'''
 ** Kirby's Adventure (USA)
 ** Super Mario Bros. 3 (USA)
