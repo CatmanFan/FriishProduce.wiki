@@ -23,17 +23,17 @@ Mario's Super Picross can additionally support ROMs at least 4 MB in size.
 
 **N64:**
 - [x] Bomberman Hero (USA; EUR)
-- [x] Custom Robo V2 (JPN) - savedata text does not render correctly
+- [x] Custom Robo V2 (JPN) - dark filter by default
 - [x] Mario Golf (USA; EUR)
 - [x] Mario Kart 64 (USA)
-- [ ] Ogre Battle 64: Person of Lordly Caliber (USA; EUR)
-- [ ] Sin and Punishment (USA; EUR)
+- [ ] Ogre Battle 64: Person of Lordly Caliber (USA; EUR/PAL60)
+- [ ] Sin and Punishment (USA; EUR/PAL60)
 - [x] Star Fox 64/Lylat Wars (USA; EUR) - dark filter by default
 - [x] Super Mario 64 (USA)
 - [x] The Legend of Zelda: Ocarina of Time (USA; EUR)
 
 Your ROM size must not exceed the total of the base ROM embedded within the WAD. If your ROM encounters a region-lock error after being injected, try again using a different region version for the ROM.
-Custom savedata is only generated if the ROM uses a cartridge saving type (EEPROM)
+Savedata is only generated if the ROM uses a cartridge saving method (EEPROM 4K / EEPROM 16K / SRAM / FlashRAM) which matches that of the base WAD. Likewise, Controller Pak support is missing by default.
 
 **Adobe Flash:** (not implemented in application as of yet)
 - [ ] Flash Placeholder (USA; EUR)
