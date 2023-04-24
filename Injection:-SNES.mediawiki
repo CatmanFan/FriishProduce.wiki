@@ -1,0 +1,15 @@
+==Virtual Console==
+Most WADs store the ROM directly within the WAD, although some others, such as Super Mario RPG, use a compressed format such as LZSS/LZ77 for the ROM file. In these cases, an application to compress the ROM needs to be provided (gbalzss or WWCXTool for example).
+
+Any games using the Super FX chip ([https://en.wikipedia.org/wiki/Super_FX#List_of_games view list]) will '''not''' work when injected into the official SNES VC emulator. This includes the following titles:
+* Dirt Racer
+* Dirt Trax FX
+* Doom
+* Star Fox/Starwing
+* Star Fox 2 (unreleased)
+* Stunt Race FX/Wild Trax
+* Super Mario World 2: Yoshi's Island
+* Vortex
+* Winter Gold
+<hr>
+Back to '''[[Injection]]'''
