@@ -1,7 +1,11 @@
 ==Virtual Console==
-In the case of Nintendo 64 VC, most titles released on Wii appear to use game-specific emulators tailored for compatibility. As such, they tend to have varying results when replacing the original ROM files. Additionally, general compatibility with other ROMs is poor (particularly Rareware games), with most simply crashing on emulator boot, and others usually having audiovisual issues or random glitches.
+In the case of Nintendo 64 VC, most titles released on Wii appear to use game-specific emulators tailored for compatibility. As such, they tend to have varying results when replacing the original ROM files. Additionally, general compatibility with other ROMs is poor (particularly Rareware games), with most simply crashing when the ROM is loaded, and others usually having audiovisual issues or random glitches.
 
 The ROM will be byteswapped via UCON64 to .z64 format first, to avoid any problems that may be encountered otherwise, and is moved to the location of the emulator ROM within the WAD (usually simply named "rom"), overwriting it.
+
+If you are using this injection method, you can additionally set some options used by the emulator:
+* Fix brightness: Detects for a dark/epilepsy filter and removes the function which enables said filter.
+* 8MB RAM: Enables Expansion Pak emulation.
 
 ===ROMC===
 The following rereleases use a special form of ROM compression, known as "ROMC":
