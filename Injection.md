@@ -32,8 +32,7 @@ Mario's Super Picross can additionally support ROMs at least 4 MB in size.
 - [x] Super Mario 64 (USA)
 - [x] The Legend of Zelda: Ocarina of Time (USA; EUR)
 
-Your ROM size must not exceed the total of the base ROM embedded within the WAD. If your ROM encounters a region-lock error after being injected, try again using a different region version for the ROM.
-Savedata is only generated if the ROM uses a cartridge saving method (EEPROM 4K / EEPROM 16K / SRAM / FlashRAM) which matches that of the base WAD. Likewise, Controller Pak support is missing by default.
+Your ROM size must not exceed the total of the base ROM embedded within the WAD.
 
 **Adobe Flash:** (not implemented in application as of yet)
 - [ ] Flash Placeholder (USA; EUR)
