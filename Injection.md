@@ -3,6 +3,7 @@ The following subarticles discuss how ROM injection and compatibility is handled
 * [NES/Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-NES)
 * [SNES/Super Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-SNES)
 * [Nintendo 64](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-N64)
+* [Shockwave Flash](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-Flash)
 
 ## Supported bases
 Due to variance between emulator revisions used in original titles, this application only supports certain selected bases. On PAL Wii systems, bases which only support 50Hz may not run at the same frame rate and/or may be region-locked to support only PAL ROMs.
@@ -34,9 +35,9 @@ Mario's Super Picross can additionally support ROMs at least 4 MB in size.
 
 Your ROM size must not exceed the total of the base ROM embedded within the WAD.
 
-**Adobe Flash:** (not implemented in application as of yet)
-- [ ] Flash Placeholder (USA; EUR)
-Search for this channel at the MarioCube website > WADs > Flash Injects, then pick the WAD corresponding to your Wii's region.
+**Adobe Flash:**
+- [x] Flash Placeholder (USA; EUR) / Back to Nature (EUR)
+If you are using the Flash Placeholder, search for it at the MarioCube website > WADs > Flash Injects, then pick the WAD corresponding to your Wii's region.
 
 ***
 
