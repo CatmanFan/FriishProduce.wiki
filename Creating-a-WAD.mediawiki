@@ -1,0 +1,1 @@
+If you choose to create a custom banner, toggle the "Customize" checkbox and fill in the relevant text fields. Optionally, you can also choose an image, preferably the title screen of the software. For most ROMs, the title screen image can be retrieved from TCRF.net, the [https://github.com/libretro/libretro-thumbnails LibRetro database], or Romhacking.net.
