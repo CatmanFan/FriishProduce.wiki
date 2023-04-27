@@ -3,14 +3,14 @@ In the case of Nintendo 64 VC, most titles released on Wii appear to use game-sp
 
 The ROM will be byteswapped via UCON64 to .z64 format first, to avoid any problems that may be encountered otherwise, and is moved to the location of the emulator ROM within the WAD (usually simply named "rom"), overwriting it.
 
-Savedata is only generated if the ROM uses a cartridge saving method (EEPROM 4K / EEPROM 16K / SRAM / FlashRAM) which matches that of the base WAD. Likewise, Controller Pak support is missing by default.
+Savedata is only generated if the ROM uses a cartridge saving method (EEPROM (4K or 16K) / SRAM / FlashRAM) which matches that of the base WAD. Likewise, Controller Pak support is missing by default.
 
 If you are using this injection method, you can additionally set some options used by the emulator:
-* Fix brightness: Detects for a dark/epilepsy filter and removes the function to enable said filter.
+* Fix brightness: Removes any function which enables a dark/epilepsy filter.
 * Extended RAM (8MB): Enables Expansion Pak emulation where it is supported.
-* Allocate 32MB for ROM: Will not work for all bases, and throws an error if the hex value to set it is not found.
+* Allocate 32MB for ROM: Will not work for all bases, and throws an error if the byte pattern to set it is not found.
 
-If your injected ROM encounters a region-lock error, try again using a different region for the ROM.
+If your injected ROM encounters a region-lock error, try again using a different region revision for the ROM.
 
 ===ROMC===
 The following rereleases use a special form of ROM compression, known as "ROMC":
@@ -18,6 +18,6 @@ The following rereleases use a special form of ROM compression, known as "ROMC":
 * Bomberman Hero
 * The Legend of Zelda: Majora's Mask
 
-For these titles, FriishProduce will use the bundled "romc.exe" application to compress the original ROM. The emulator ROM, within the WAD, is stored as "romc" (not "rom") within the contents of the base WAD.
+For these titles, a third-party ROMC compressor program is used to compress the original ROM. The emulator ROM, within the WAD, is stored as "romc" (not "rom") within the contents of the base WAD.
 <hr>
 Back to '''[[Injection]]'''
