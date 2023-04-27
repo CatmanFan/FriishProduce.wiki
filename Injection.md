@@ -37,6 +37,7 @@ Your ROM size must not exceed the total of the base ROM embedded within the WAD.
 
 **Adobe Flash:**
 - [x] Flash Placeholder (USA; EUR) / Back to Nature (EUR)
+
 If you are using the Flash Placeholder, search for it at the MarioCube website > WADs > Flash Injects, then pick the WAD corresponding to your Wii's region.
 
 ***
