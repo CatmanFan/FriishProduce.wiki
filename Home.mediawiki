@@ -1,5 +1,7 @@
 '''Welcome to the FriishProduce wiki!'''
 
 Here you will learn about how to setup and use the (v)Wii WAD injector application.
+
+'''This wiki is currently under construction! Several features and/or errors may not be documented as of yet.'''
 <hr>
 Proceed to '''[[Setup]]'''
