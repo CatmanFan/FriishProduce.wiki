@@ -6,3 +6,5 @@
 ** [[Injection: N64|Nintendo 64]]
 ** [[Injection: SEGA|SMS & GEN/MD]]
 * [[Creating a WAD]]
+<hr>
+* [[Translation]]
