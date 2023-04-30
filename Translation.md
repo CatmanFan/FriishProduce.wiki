@@ -12,6 +12,13 @@ FriishProduce uses a JSON file system to handle text strings, which can be easil
 ```
 * Again, "*xx*" should be the filename/ISO code representing the language, with "name" being the native name.
 
-4. Afterwards, simply translate the values of each English string following the metada. These are listed in the format of a <string, string> Dictionary.
+4. Afterwards, simply translate the values of each English string following the metadata. These are listed in the style of a <string, string> Dictionary. Example:
+```
+  "example": {
+    "c000": "1st string to edit",
+    "c001": "2ème chaîne à modifier",
+    "c002": "Tercera cadena a modificar"
+  }
+```
 
 **Make sure to not change the key names on the left-hand side, otherwise your translated text may not be formatted or your JSON may not be detected correctly.**
