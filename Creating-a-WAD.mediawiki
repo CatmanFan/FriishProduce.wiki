@@ -1,3 +1,5 @@
+When selecting a ROM, in certain instances you can also optionally choose a patch file (*.ips/*.bps). Clicking the Patch checkbox under the "Open ROM" button will open a browse file dialog where you can search for your desired patch file, after which it will be applied to the ROM itself during injection.
+
 If you choose to create a custom banner, enable the "Customize" checkbox and fill in the relevant text fields. Optionally, you can also choose an image, preferably the title screen of the software. For most ROMs, the title screen image can be retrieved from TCRF.net, the [https://github.com/libretro/libretro-thumbnails LibRetro database], or Romhacking.net.
 
 On the content options page, you can also toggle the option to make your generated channel region-free. This fixes any problems that may surface when launching the channel from the Wii Menu on a console that does not match its region (for example, the message "This channel cannot be used").
