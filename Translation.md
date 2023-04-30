@@ -1,0 +1,16 @@
+FriishProduce uses a JSON file system to handle text strings, which can be easily localized to your language. Just perform the following steps:
+1. Create a new .json using the "en.json" (English) file as a template, and rename your copy to "*xx{-XX}*.json", where the filename indicates the ISO 639-1 code of your language (e.g. if it's Japanese, "ja.json", or "pt-BR.json" for Brazilian Portuguese).
+2. Open the .json using a text editor, then edit the values in "metadata" section, which looks like this:
+```
+{
+  "metadata": {
+    "code": "xx-XX",
+    "name": "Langue",
+    "author": "Auteur"
+  },
+```
+* Again, "*xx*" should be the filename/ISO code representing the language, with "name" being the native name.
+
+3. Afterwards, simply translate the values of each English string following the metada. These are listed in the format of a <string, string> Dictionary.
+
+**Make sure to not change the key names on the left-hand side, otherwise your translated text may not be formatted or your JSON may not be detected correctly.**
