@@ -1,8 +1,8 @@
 For this application and its third-party components to work correctly, you must need the following minimum requirements:
 * OS: '''Windows 7 or newer'''
-* .NET Frameworks:
-** '''.NET 2.0''' (needed for libWiiSharp)
-** '''.NET 4.7.2''' (needed for ccf-tools)
+* Redistributables:
+** '''.NET Framework 2.0''' (needed for libWiiSharp)
+** '''.NET Framework 4.7.2''' and '''Microsoft Visual C++ Redistributable for Visual Studio 2019''' (needed for ccf-tools)
 * Required by HowardC Tools:
 ** '''ActiveX Control Pad'''
 *** [http://download.microsoft.com/download/activexcontrolpad/install/4.0.0.950/win98mexp/en-us/setuppad.exe Setup]: run in Windows XP (SP3) compatibility mode
