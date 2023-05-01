@@ -23,4 +23,4 @@ FriishProduce uses a JSON file system to handle text strings, which can be easil
 
 **Make sure to not change the key names on the left-hand side, otherwise your translated text may not be formatted or your JSON may not be detected correctly.**
 
-**Note:** If a new version is released, you may likely need to update your translation file based from changes done to the en.json.
+**Note:** If a new version is released, you may likely need to update your translation file accordingly based on changes done to the en.json.
