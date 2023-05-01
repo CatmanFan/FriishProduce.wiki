@@ -20,7 +20,6 @@ FriishProduce uses a JSON file system to handle text strings, which can be easil
     "c002": "Tercera cadena a modificar"
   }
 ```
-
-**Make sure to not change the key names on the left-hand side, otherwise your translated text may not be formatted or your JSON may not be detected correctly.**
+You can also remove any string that you don't need to be translated. **A reminder to make sure to not change the key names on the left-hand side, otherwise your translated text may not be formatted or your JSON may not be detected correctly.**
 
 **Note:** If a new version is released, you may likely need to update your translation file accordingly based on changes done to the en.json.
