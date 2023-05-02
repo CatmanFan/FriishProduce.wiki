@@ -8,34 +8,45 @@ The following subarticles discuss how ROM injection and compatibility is handled
 ## Supported bases
 Due to variance between emulator revisions used in original titles, this application only supports certain selected bases. On PAL Wii systems, bases which only support 50Hz may not run at the same frame rate and/or may be region-locked to support only PAL ROMs.
 
-The following channels are allowed as of the current release (checkbox indicates whether each one has been confirmed to be tested w/no issues):
+The following channels are allowed as of the current release:
 
 **NES:**
-- [x] Kirby's Adventure (USA) - ROM CHR size: 32 x ​8 KB; ROM PRG size: 32 x 16 KB
-- [x] Ninja Gaiden (EUR/PAL60) - ROM CHR size: 16 x ​8 KB; ROM PRG size: 8 x 16 KB
-- [x] Super Mario Bros. 3 (USA) - ROM CHR size: 16 x ​8 KB; ROM PRG size: 16 x 16 KB
+* Kirby's Adventure  🇺🇸 🇪🇺 🇯🇵 🇰🇷
+  * ROM CHR size: 32 x ​8 KB; ROM PRG size: 32 x 16 KB
+* Ninja Gaiden  🇪🇺
+  * **PAL60**
+  * ROM CHR size: 16 x ​8 KB; ROM PRG size: 8 x 16 KB
+* Super Mario Bros. 3  🇺🇸 🇪🇺 🇯🇵 🇰🇷
+  * ROM CHR size: 16 x ​8 KB; ROM PRG size: 16 x 16 KB
 
 Your ROM size must not exceed the total of the base ROM embedded within the WAD.
 
 **SNES:**
-- [x] Donkey Kong Country 2/Super Donkey Kong 2 (USA; EUR/PAL50; JPN) - original ROM size: 4 MB
-- [x] Mario's Super Picross (EUR/PAL60) - original ROM size: 1 MB; can support ROMs at least 4 MB
+* Donkey Kong Country 2/Super Donkey Kong 2  🇺🇸 🇪🇺 🇯🇵 🇰🇷
+  * Original ROM size: 4 MB
+* Mario's Super Picross  🇪🇺
+  * **PAL60**
+  * Original ROM size: 1 MB; can support ROMs at least 4 MB
 
 **N64:**
-- [x] Bomberman Hero (USA; EUR)
-- [x] Custom Robo V2 (JPN) - *dark filter by default*
-- [x] Mario Golf (USA; EUR)
-- [x] Mario Kart 64 (USA)
-- [x] Ogre Battle 64: Person of Lordly Caliber (USA; EUR/PAL60)
-- [ ] Sin and Punishment (USA; EUR/PAL60)
-- [x] Star Fox 64/Lylat Wars (USA; EUR) - *dark filter by default*
-- [x] Super Mario 64 (USA)
-- [x] The Legend of Zelda: Ocarina of Time (USA; EUR)
+* Bomberman Hero  🇺🇸 🇪🇺
+* Custom Robo V2  🇯🇵
+  * *Dark filter by default*
+* Mario Golf  🇺🇸 🇪🇺
+* Mario Kart 64  🇺🇸 🇪🇺 🇯🇵 🇰🇷
+* Ogre Battle 64: Person of Lordly Caliber  🇺🇸 🇪🇺
+  * **PAL60**
+* Sin and Punishment  🇺🇸 🇪🇺 🇯🇵
+  * **PAL60**
+* Star Fox 64/Lylat Wars  🇺🇸 🇪🇺
+  * *Dark filter by default*
+* Super Mario 64  🇺🇸 🇪🇺 🇯🇵
+* The Legend of Zelda: Ocarina of Time  🇺🇸 🇪🇺 🇯🇵
 
 Your ROM size must not exceed the total of the base ROM embedded within the WAD.
 
 **Adobe Flash:**
-- [x] Flash Placeholder (USA; EUR) / Back to Nature (EUR)
+* Flash Placeholder  🇺🇸 🇪🇺 / Back to Nature  🇪🇺
 
 If you are using the Flash Placeholder, search for it at the MarioCube website > WADs > Flash Injects, then download the WAD corresponding to your Wii's region.
 
