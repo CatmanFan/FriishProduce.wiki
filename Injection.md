@@ -35,14 +35,14 @@ The following channels are allowed as of the current release:
 * The Legend of Zelda: Ocarina of Time (USA; EUR; JPN)
 * Yoshi's Story (USA; EUR; JPN)
 
+**Master System:**
+* Phantasy Star (USA; EUR) - *emulator revision: v3*
+* Sonic the Hedgehog (USA; EUR; JPN) - *emulator revision: v2*
+
 **Mega Drive/Genesis:**
 * Comix Zone (USA; EUR; JPN) - *emulator revision: v1*
 * Pulseman (USA; EUR) - *emulator revision: v3*
 * Sonic the Hedgehog 3 (USA; EUR; JPN) - *emulator revision: v2*
-
-**Master System:**
-* Phantasy Star (USA; EUR) - *emulator revision: v3*
-* Sonic the Hedgehog (USA; EUR; JPN) - *emulator revision: v2*
 
 **Adobe Flash:**
 * Flash Placeholder (USA; EUR) / Back to Nature (EUR)
