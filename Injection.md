@@ -22,15 +22,18 @@ The following channels are allowed as of the current release:
 * Mario's Super Picross (EUR/PAL60) - *original ROM size: 1 MB; can support ROMs at least 4 MB*
 
 **N64:**
-* Bomberman Hero (USA; EUR)
-* Custom Robo V2 (JPN) - *dark filter by default*
-* Mario Golf (USA; EUR)
+* Bomberman Hero (USA; EUR; JPN)
+* F-Zero X (USA; EUR; JPN)
+* Custom Robo V2 (JPN)
+* Mario Golf (USA; EUR; JPN)
 * Mario Kart 64 (USA; EUR; JPN; KOR)
+* Mario Party 2 (USA; EUR)
 * Ogre Battle 64: Person of Lordly Caliber (USA; EUR/PAL60)
 * Sin and Punishment (USA; EUR/PAL60; JPN)
-* Star Fox 64/Lylat Wars (USA; EUR) - *dark filter by default*
+* Star Fox 64/Lylat Wars (USA; EUR; JPN; KOR)
 * Super Mario 64 (USA; EUR)
 * The Legend of Zelda: Ocarina of Time (USA; EUR; JPN)
+* Yoshi's Story (USA; EUR; JPN)
 
 **Mega Drive/Genesis:**
 * Comix Zone (USA; EUR; JPN) - *emulator revision: v1*
