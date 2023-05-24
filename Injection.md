@@ -31,13 +31,14 @@ The following channels are allowed as of the current release:
 * Ogre Battle 64: Person of Lordly Caliber (USA; EUR/PAL60)
 * Sin and Punishment (USA; EUR/PAL60; JPN)
 * Star Fox 64/Lylat Wars (USA; EUR; JPN; KOR)
-* Super Mario 64 (USA; EUR)
+* Super Mario 64 (USA; EUR; JPN)
 * The Legend of Zelda: Ocarina of Time (USA; EUR; JPN)
 * Yoshi's Story (USA; EUR; JPN)
 
 **Mega Drive/Genesis:**
 * Comix Zone (USA; EUR; JPN) - *emulator revision: v1*
 * Pulseman (USA; EUR) - *emulator revision: v3*
+* Sonic the Hedgehog 3 (USA; EUR; JPN) - *emulator revision: v2*
 
 **Master System:**
 * Phantasy Star (USA; EUR) - *emulator revision: v3*
