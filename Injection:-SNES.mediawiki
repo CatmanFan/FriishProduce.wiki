@@ -13,6 +13,7 @@ Any games using the Super FX chip ([https://en.wikipedia.org/wiki/Super_FX#List_
 * Winter Gold
 
 For any games using the SA-1 chip ([https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips#List_of_Super_NES_games_with_enhancement_chips view list]), these should only be injected on these base WADs:
+
 * Super Mario RPG: Legend of the Seven Stars
 * Kirby's Dream Land 3
 * Kirby Super Star
