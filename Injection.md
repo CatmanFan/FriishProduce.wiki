@@ -3,7 +3,7 @@ The following subarticles discuss how ROM injection and compatibility is handled
 * [NES/Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-NES)
 * [SNES/Super Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-SNES)
 * [Nintendo 64](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-TG16-PCE-HuCARD)
-* [TurboGrafx-16/PC Engine HuCARD](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-TG16)
+* [TurboGrafx-16/PC Engine HuCARD](https://github.com/CatmanFan/FriishProduce/wiki/Injection:-TG16-&-PCE-HuCARD)
 * [Shockwave Flash](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-Flash)
 
 ## Supported bases
