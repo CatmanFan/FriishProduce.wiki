@@ -5,6 +5,7 @@
 ** [[Injection: SNES|SNES/Super Famicom]]
 ** [[Injection: N64|Nintendo 64]]
 ** [[Injection: SEGA|SMS & GEN/MD]]
+** [[Injection: TG16 & PCE HuCARD|TG-16/PCE HuCARD]]
 * [[Creating a WAD]]
 <hr>
 * [[Translation]]
