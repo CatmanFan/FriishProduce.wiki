@@ -9,6 +9,8 @@ The following subarticles discuss how ROM injection and compatibility is handled
 ## Supported bases
 Due to variance between emulator revisions used in original titles and to minimize compatibility issues, this application is set to only support certain selected bases. On PAL Wii systems, bases which only support 50Hz may not run at the same frame rate and/or may be region-locked to support only PAL ROMs.
 
+Some bases use separate emulator revisions which may differ in functionality or compatibility for ROMs. These are marked below with the version used where appropriate.
+
 The following channels are allowed as of the current release:
 
 **NES:**
