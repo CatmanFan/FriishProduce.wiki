@@ -7,11 +7,12 @@ The following subarticles discuss how ROM injection and compatibility is handled
 * [Shockwave/Adobe Flash](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-Flash)
 
 ## Supported bases
-To minimize potential compatibility issues, this application is set to only support certain selected bases, whereas other base WADs not listed may not be detected/usable. On PAL Wii systems, bases which only support 50Hz may not run at the same frame rate and/or may be region-locked to support only PAL ROMs.
+To minimize potential compatibility issues, this application is set to only support certain selected bases, whereas other base WADs not listed may not be detected or usable. On PAL Wii systems, bases which only support 50Hz may not run at the same frame rate and/or may be region-locked to support only PAL ROMs.
 
 Some bases use separate emulator revisions which may differ in functionality or compatibility for ROMs. These are marked below with the version used where appropriate.
 
-The following channels are allowed as of the current release:
+### List
+The following base channels are allowed as of the current release:
 
 **NES:**
 * Kirby's Adventure (USA; EUR; JPN; KOR) - *ROM CHR size: 32 x ​8 KB; ROM PRG size: 32 x 16 KB*
