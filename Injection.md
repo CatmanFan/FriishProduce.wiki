@@ -4,10 +4,10 @@ The following subarticles discuss how ROM injection and compatibility is handled
 * [SNES/Super Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-SNES)
 * [Nintendo 64](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-N64)
 * [TurboGrafx-16/PC Engine HuCARD](https://github.com/CatmanFan/FriishProduce/wiki/Injection:-TG16-&-PCE-HuCARD)
-* [Shockwave Flash](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-Flash)
+* [Shockwave/Adobe Flash](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-Flash)
 
 ## Supported bases
-Due to variance between emulator revisions used in original titles and to minimize compatibility issues, this application is set to only support certain selected bases. On PAL Wii systems, bases which only support 50Hz may not run at the same frame rate and/or may be region-locked to support only PAL ROMs.
+To minimize potential compatibility issues, this application is set to only support certain selected bases, whereas other base WADs not listed may not be detected/usable. On PAL Wii systems, bases which only support 50Hz may not run at the same frame rate and/or may be region-locked to support only PAL ROMs.
 
 Some bases use separate emulator revisions which may differ in functionality or compatibility for ROMs. These are marked below with the version used where appropriate.
 
