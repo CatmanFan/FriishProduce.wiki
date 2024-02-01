@@ -11,8 +11,8 @@ For this application and its third-party components to work correctly, you must 
 
 Additionally, you will also need to supply WAD files that can be stored within the applications's bases folder.
 
-Once you have installed the relevant frameworks and components listed, open FriishProduce and select a platform. On the next page, click the "+" button and search for a WAD. If it is supported by the current version of the database (check [[Legacy/Injection|Injection > Supported bases]] for what is currently available), then the WAD file will be copied to the bases folder.
+Once you have installed the relevant frameworks and components listed, open FriishProduce and select a platform. On the next page, click the "+" button and search for a WAD. If it is supported by the current version of the database (check [[FriishProduce Legacy ‐ Injection|Injection > Supported bases]] for what is currently available), then the WAD file will be copied to the bases folder.
 
 Note that some antivirus programs may detect this application as a false-positive (among them, Microsoft Defender may prompt to auto-scan it before opening). See [https://www.virustotal.com/gui/file/c699f2bca6eb8a7ab49cf2eccb6eedadbd7de7ca55ca053b3819ce44af85ba36?nocache=1 here] for a full list of security vendors' analysis.
 <hr>
-Proceed to '''[[Legacy/Injection|Injection]]'''
+Proceed to '''[[FriishProduce Legacy ‐ Injection|Injection]]'''
