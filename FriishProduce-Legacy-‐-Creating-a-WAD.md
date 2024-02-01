@@ -21,13 +21,12 @@ Additionally:
 * You can also change the image resizing & interpolation mode.
 
 ## 4. Content options & saving
+<div align=center><img src="https://github.com/CatmanFan/FriishProduce/assets/30674270/a9b808ee-1023-4b7b-b916-75af94d95418" width=500 height=355 /></div><br>
 
-<div align=center><img src="https://github.com/CatmanFan/FriishProduce/assets/30674270/34f8af85-f729-4888-b5db-441c622a2805" width=500 height=355 /></div><br>
+You can adjust other content options for the WAD (such as the WAD's title ID, whether to include the "Operations Guide" option in the HOME Menu, etc.), (*highlighted in green*) as well as emulator settings where available (*highlighted in blue*).
 
-You can adjust other content options for the WAD (such as the WAD's title ID, whether to include the "Operations Guide" option in the HOME Menu, etc.), (*highest above highlighted*) as well as emulator settings where available (*second highest highlighted*).
-
-Once you're done, click Save (*highlighted in the bottom*) and enter a filename. Assuming everything goes well, you will now have your injected WAD ready to use.
+Once you're done, click Save (*highlighted at the bottom*) and enter a filename. Assuming everything goes well, you will now have your injected WAD ready to use.
 
 ***
 
-Go back to **[FriishProduce Legacy](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy)**
+Back to **[FriishProduce Legacy](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy)**
