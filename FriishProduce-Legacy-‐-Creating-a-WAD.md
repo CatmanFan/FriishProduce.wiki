@@ -6,7 +6,7 @@ Assuming you have already imported a WAD to the bases list, click on the Browse 
 
 ## 2. Banner (optional)
 
-<div align=center><img src="https://github-production-user-asset-6210df.s3.amazonaws.com/30674270/301514259-a5b12d33-4c0d-4748-91bc-799600888c62.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240201T130949Z&X-Amz-Expires=300&X-Amz-Signature=3181b6b1ca28f38dcde9d0bfba8cee022cacdbd7fabac67362c0ecfcaed6f174&X-Amz-SignedHeaders=host&actor_id=30674270&key_id=0&repo_id=625060006" width=500 height=355 /></div><br>
+<div align=center><img src="https://github.com/CatmanFan/FriishProduce/assets/30674270/a5b12d33-4c0d-4748-91bc-799600888c62" width=500 height=355 /></div><br>
 
 If you want to add a custom banner to your WAD, check the Customize checkbox (*highlighted above*), and fill in each of the textboxes, then set the year and players settings to the release year and number of players supported by the game respectively.
 
@@ -14,3 +14,11 @@ Additionally:
 * You can automatically fill in the data fields of the title, year and players, as well as get an image, from the LibRetro database with the button at the bottom, depending on whether the ROM is supported (official games are more likely to be included than ROM hacks).
 * If you want to import a banner from another WAD to customize, check the "Edit using a banner from other base" checkbox and search for a base to use (note that you must have more than one WAD supplied in the database for this option to be available).
 * You can also change the image resizing & interpolation mode.
+
+## 3. Content options & saving
+
+<div align=center><img src="https://github.com/CatmanFan/FriishProduce/assets/30674270/34f8af85-f729-4888-b5db-441c622a2805" width=500 height=355 /></div><br>
+
+You can adjust other content options for the WAD (such as the WAD's title ID, whether to include the "Operations Guide" option in the HOME Menu, etc.), (*highest above highlighted*) as well as emulator settings where available (*second highest highlighted*).
+
+Once you're done, click Save (*highlighted in the bottom*) and enter a filename. Assuming everything goes well, you will now have your injected WAD ready to use.
