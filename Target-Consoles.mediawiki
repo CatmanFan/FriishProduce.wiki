@@ -1,0 +1,6 @@
+The following subarticles discuss how ROM injection and compatibility is handled for each platform.
+* [[NES|NES/Famicom]]
+* [[SNES|SNES/Super Famicom]]
+* [[N64|Nintendo 64]]
+* [[PCE|TurboGrafx-16/PC Engine]] (HuCARD)
+* |[Flash|Shockwave/Adobe Flash]]
