@@ -18,4 +18,4 @@ For any games using the SA-1 chip ([https://en.wikipedia.org/wiki/List_of_Super_
 * Kirby's Dream Land 3
 * Kirby Super Star
 <hr>
-Back to '''[[Injection]]'''
+Back to '''[[Target Consoles]]'''
