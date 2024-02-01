@@ -1,4 +1,4 @@
-For this application and its third-party components to work correctly, you must need the following minimum requirements:
+You will need the following minimum requirements:
 * OS: '''Windows 7 or newer'''
 * Redistributables:
 ** '''.NET Framework 2.0''' (needed for libWiiSharp)
@@ -9,9 +9,11 @@ For this application and its third-party components to work correctly, you must 
 ** '''comdlg32.ocx''', '''comctl32.ocx''' and '''mscomctl.ocx'''
 *** Download these files, then register them using regsvr32.
 
-Additionally, you will also need to supply WAD files that can be stored within the applications's bases folder.
+Additionally, you will also need WAD files that can be stored within the applications's bases folder.
 
-Once you have installed the relevant frameworks and components listed, open FriishProduce and select a platform. On the next page, click the "+" button and search for a WAD. If it is supported by the current version of the database (check [[FriishProduce Legacy ‐ Injection|Injection > Supported bases]] for what is currently available), then the WAD file will be copied to the bases folder.
+<hr><div align=center><img src="https://github-production-user-asset-6210df.s3.amazonaws.com/30674270/301511217-ceebff62-6d9e-439f-bd96-9da5808d8800.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240201T125802Z&X-Amz-Expires=300&X-Amz-Signature=3e7ba5bb9dce02cdfc28a34d841d8fd9b28189a08ec992ca4668efe6fa1a84f5&X-Amz-SignedHeaders=host&actor_id=30674270&key_id=0&repo_id=625060006" /></div><br>
+
+Once you have installed the relevant frameworks and components listed, open FriishProduce and select a target platform.<br>On the next page, click the "+" button (*highlighted above*) and browse for the WAD you're using. If it is supported by the database, then the WAD file will be copied to the bases folder (check [[FriishProduce Legacy ‐ Injection|Injection > Supported bases]] for what is available as of v0.26-beta).
 
 Note that some antivirus programs may detect this application as a false-positive (among them, Microsoft Defender may prompt to auto-scan it before opening). See [https://www.virustotal.com/gui/file/c699f2bca6eb8a7ab49cf2eccb6eedadbd7de7ca55ca053b3819ce44af85ba36?nocache=1 here] for a full list of security vendors' analysis.
 <hr>
