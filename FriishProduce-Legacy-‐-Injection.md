@@ -1,10 +1,10 @@
 ## Platforms
 The following subarticles discuss how ROM injection and compatibility is handled for each platform.
-* [NES/Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-NES)
-* [SNES/Super Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-SNES)
-* [Nintendo 64](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-N64)
-* [TurboGrafx-16/PC Engine HuCARD](https://github.com/CatmanFan/FriishProduce/wiki/Injection:-TG16-&-PCE-HuCARD)
-* [Shockwave/Adobe Flash](https://github.com/CatmanFan/FriishProduce/wiki/Injection%3A-Flash)
+* [NES/Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection-%28NES%29)
+* [SNES/Super Famicom](https://github.com/CatmanFan/FriishProduce/wiki/Injection-%28SNES%29)
+* [Nintendo 64](https://github.com/CatmanFan/FriishProduce/wiki/Injection-%28N64%29)
+* [TurboGrafx-16/PC Engine HuCARD](https://github.com/CatmanFan/FriishProduce/wiki/Injection-%28TG16-&-PCE-HuCARD%29)
+* [Shockwave/Adobe Flash](https://github.com/CatmanFan/FriishProduce/wiki/Injection-%28Flash%29)
 
 ## Supported bases
 To minimize potential compatibility issues, this application is set to only support certain selected bases, whereas other base WADs not listed may not be detected or usable. On PAL Wii systems, bases which only support 50Hz may not run at the same frame rate and/or may be region-locked to support only PAL ROMs.
@@ -12,7 +12,7 @@ To minimize potential compatibility issues, this application is set to only supp
 Some bases use separate emulator revisions which may differ in functionality or compatibility for ROMs. These are marked below with the version used where appropriate.
 
 ### List
-The following base channels are allowed as of the current release:
+The following base channels are allowed as of the latest legacy version ([v0.26-beta](https://github.com/CatmanFan/FriishProduce/releases/tag/v0.26-beta)):
 
 **NES:**
 * Kirby's Adventure (USA; EUR; JPN; KOR) - *ROM CHR size: 32 x ​8 KB; ROM PRG size: 32 x 16 KB*
@@ -99,4 +99,4 @@ If you are using the Flash Placeholder, search for it at the MarioCube website >
 
 ***
 
-Proceed to **[Creating a WAD](https://github.com/CatmanFan/FriishProduce/wiki/Creating-a-WAD)**
+Proceed to **[Creating a WAD](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy-‐-Creating-a-WAD)**
