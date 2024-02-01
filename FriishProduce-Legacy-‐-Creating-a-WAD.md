@@ -1,0 +1,16 @@
+## 1. ROM & patch
+
+<div align=center><img src="https://github-production-user-asset-6210df.s3.amazonaws.com/30674270/301515500-aacc3300-24c2-4a7a-9940-5d7e8c91e89a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240201T131414Z&X-Amz-Expires=300&X-Amz-Signature=49004ca827e833cd46be8fe3608ab95552a3f67ada6e6b88f85944c63f46b47c&X-Amz-SignedHeaders=host&actor_id=30674270&key_id=0&repo_id=625060006" width=500 height=355 /></div><br>
+
+Assuming you have already imported a WAD to the bases list, click on the Browse button (*highlighted above*) and search for the ROM/disc image you want to inject.<br>If you're using a patch, check the checkbox above and likewise browse for the patch file.
+
+## 2. Banner (optional)
+
+<div align=center><img src="https://github-production-user-asset-6210df.s3.amazonaws.com/30674270/301514259-a5b12d33-4c0d-4748-91bc-799600888c62.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240201T130949Z&X-Amz-Expires=300&X-Amz-Signature=3181b6b1ca28f38dcde9d0bfba8cee022cacdbd7fabac67362c0ecfcaed6f174&X-Amz-SignedHeaders=host&actor_id=30674270&key_id=0&repo_id=625060006" width=500 height=355 /></div><br>
+
+If you want to add a custom banner to your WAD, check the Customize checkbox (*highlighted above*), and fill in each of the textboxes, then set the year and players settings to the release year and number of players supported by the game respectively.
+
+Additionally:
+* You can automatically fill in the data fields of the title, year and players, as well as get an image, from the LibRetro database with the button at the bottom, depending on whether the ROM is supported (official games are more likely to be included than ROM hacks).
+* If you want to import a banner from another WAD to customize, check the "Edit using a banner from other base" checkbox and search for a base to use (note that you must have more than one WAD supplied in the database for this option to be available).
+* You can also change the image resizing & interpolation mode.
