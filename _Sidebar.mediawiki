@@ -1,13 +1,16 @@
 * [[Home]]
-* Legacy (v0.0.1.0 to v0.26-beta)
-** [[Setup]]
-** [[Injection]]
-*** [[Injection: NES|NES/Famicom]]
-*** [[Injection: SNES|SNES/Super Famicom]]
-*** [[Injection: N64|Nintendo 64]]
-*** [[Injection: SEGA|SMS & GEN/MD]]
-*** [[Injection: TG16 & PCE HuCARD|TG-16/PCE HuCARD]]
-*** [[Injection: Flash|Shockwave/Adobe Flash]]
-** [[Creating a WAD]]
-<hr>
 * [[Translation]]
+<hr>
+* FriishProduce v1.0
+** [[Setup]]
+<hr>
+* FriishProduce Legacy (v0.0.1.0 to v0.26-beta)
+** [[FriishProduce Legacy - Setup|Setup]]
+** [[FriishProduce Legacy - Injection|Injection]]
+*** [[FriishProduce Legacy - Injection (NES)|NES/Famicom]]
+*** [[FriishProduce Legacy - Injection (SNES)|SNES/Super Famicom]]
+*** [[FriishProduce Legacy - Injection (N64)|Nintendo 64]]
+*** [[FriishProduce Legacy - Injection (SEGA)|SMS & GEN/MD]]
+*** [[FriishProduce Legacy - Injection (TG16 & PCE HuCARD)|TG-16/PCE HuCARD]]
+*** [[FriishProduce Legacy - Injection (Flash)|Shockwave/Adobe Flash]]
+** [[FriishProduce Legacy - Creating a WAD|Creating a WAD]]
