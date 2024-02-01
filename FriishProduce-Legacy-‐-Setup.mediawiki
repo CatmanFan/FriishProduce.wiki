@@ -13,4 +13,4 @@ Additionally, you will also need WAD files that can be stored within the applica
 
 Note that some antivirus programs may detect this application as a false-positive (among them, Microsoft Defender may prompt to auto-scan it before opening). See [https://www.virustotal.com/gui/file/c699f2bca6eb8a7ab49cf2eccb6eedadbd7de7ca55ca053b3819ce44af85ba36?nocache=1 here] for a full list of security vendors' analysis.
 <hr>
-Proceed to '''[[FriishProduce Legacy ‐ Injection|Injection]]'''
+Proceed to '''[[FriishProduce Legacy ‐ Creating a WAD|Creating a WAD]]'''
