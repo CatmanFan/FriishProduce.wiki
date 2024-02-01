@@ -9,7 +9,7 @@
 * ''[[FriishProduce v1.0]]'' ''(and above)''
 ** [[Setup]]
 <hr>
-* [[Target Consoles]]
+* [[Platforms]]
 ** [[NES|NES/Famicom]]
 ** [[SNES|SNES/Super Famicom]]
 ** [[N64|Nintendo 64]]
