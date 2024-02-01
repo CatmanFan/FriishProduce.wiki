@@ -22,3 +22,7 @@ Additionally:
 You can adjust other content options for the WAD (such as the WAD's title ID, whether to include the "Operations Guide" option in the HOME Menu, etc.), (*highest above highlighted*) as well as emulator settings where available (*second highest highlighted*).
 
 Once you're done, click Save (*highlighted in the bottom*) and enter a filename. Assuming everything goes well, you will now have your injected WAD ready to use.
+
+***
+
+Go back to **[FriishProduce Legacy](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy)**
