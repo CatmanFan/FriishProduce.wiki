@@ -1,6 +1,11 @@
 * [[Home]]
 * [[Translation]]
 <hr>
+* ''[[FriishProduce Legacy]]''
+** [[FriishProduce Legacy ‐ Setup|Setup]]
+** [[FriishProduce Legacy ‐ Creating a WAD|Creating a WAD]]
+*** [[FriishProduce Legacy ‐ Supported Bases|Supported Bases]]
+<hr>
 * FriishProduce v1.0
 ** [[Setup]]
 ** [[Injection]]
@@ -10,8 +15,3 @@
 *** [[Injection (SEGA)|SMS & GEN/MD]]
 *** [[Injection (TG16 & PCE HuCARD)|TG-16/PCE HuCARD]]
 *** [[Injection (Flash)|Shockwave/Adobe Flash]]
-<hr>
-* FriishProduce Legacy (v0.0.1.0 to v0.26-beta)
-** [[FriishProduce Legacy ‐ Setup|Setup]]
-** [[FriishProduce Legacy ‐ Creating a WAD|Creating a WAD]]
-*** [[FriishProduce Legacy ‐ Supported Bases|Supported Bases]]
