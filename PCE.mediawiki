@@ -1,0 +1,22 @@
+==Virtual Console==
+The emulator which exists for the TurboGrafx-16/PC Engine Virtual Console can support either ''HuCARD'' or ''CD-ROM'' types. The following section will focus on the HuCARD ROM type.
+
+===HuCARD===
+Most WADs store the ROM directly within the WAD as-is (raw format), although some others, such as '''Bomberman '94''' and '''Street Fighter II': Champion Edition''', use a compressed format such as LZ77 for the ROM file. In these cases, an application to compress the ROM needs to be provided (WWCXTool for example).
+
+Currently, FriishProduce only supports injecting HuCARD games. CD games support is planned but not implemented yet.
+
+===SuperGrafx===
+The following Virtual Console bases can support SuperGrafx ROMs:
+* Daimakaimura (JPN)
+* Darius Plus (JPN)
+
+Likewise, other games made for the SuperGrafx hardware ([https://en.wikipedia.org/wiki/PC_Engine_SuperGrafx#Software view list]) or that are enhanced when playing on SuperGrafx will ''only'' work with both of these bases, otherwise it will display a black screen. This includes the following titles other than the bases mentioned above:
+* 1941: Counter Attack
+* Aldynes: The Misson Code for Rage Crisis
+* Battle Ace<!-- * Daimakaimura (Ghouls 'n Ghosts) -->
+* Darius Alpha<!-- * Darius Plus -->
+* Madou King Granzort
+
+<hr>
+Back to '''[[Target Consoles]]'''
