@@ -1,7 +1,7 @@
 ## 1. Getting a base WAD
 <div align=center><img src="https://github.com/CatmanFan/FriishProduce/assets/30674270/3b91de6a-c781-4b1a-8c4e-056dbb472922" width=500 height=355 /></div><br>
 
-Open FriishProduce and select a target platform.<br>On the second page (*pictured above*), click the "+" button (*highlighted*) and browse for the WAD you're using. If it is supported by the database, then the WAD file will be copied to the bases folder (check **[Injection > Supported bases](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy-%E2%80%90-Injection)** for what is available).
+Open FriishProduce and select a target platform.<br>On the second page (*pictured above*), click the "+" button (*highlighted*) and browse for the WAD you're using. If it is supported by the database, then the WAD file will be copied to the bases folder (check **[Supported Bases](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy-%E2%80%90-Supported-Bases)** for what is available).
 
 ## 2. ROM & patch
 
