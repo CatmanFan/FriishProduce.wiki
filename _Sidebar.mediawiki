@@ -6,7 +6,7 @@
 ** [[FriishProduce Legacy ‐ Creating a WAD|Creating a WAD]]
 *** [[FriishProduce Legacy ‐ Supported Bases|Supported Bases]]
 <hr>
-* FriishProduce v1.0
+* ''[[FriishProduce v1.0]] (and above)''
 ** [[Setup]]
 ** [[Injection]]
 *** [[Injection (NES)|NES/Famicom]]
