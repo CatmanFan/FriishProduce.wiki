@@ -1,4 +1,4 @@
-<div align=center><img src="https://github.com/CatmanFan/FriishProduce/assets/30674270/41e75431-dd12-4279-b9a2-d3639655cb97" width=500 height=355 /></div>
+<div align=center><img src="https://github.com/CatmanFan/FriishProduce/assets/30674270/41e75431-dd12-4279-b9a2-d3639655cb97" width=500 height=355 /></div><br>
 
 This is the section for how to use the new edition of FriishProduce starting from version v1.0. This edition uses an MDI tab interface (*pictured above*) and while some features have been ported from previous releases, others are rewritten from scratch or updated to fix bugs.
 
@@ -8,4 +8,4 @@ Further updates are expected in the near future, before this version eventually 
 
 <hr>
 
-Proceed to **[Setup](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy-%E2%80%90-Setup)**
+Proceed to **[Setup](https://github.com/CatmanFan/FriishProduce/wiki/Setup)**
