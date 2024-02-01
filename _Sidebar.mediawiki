@@ -13,5 +13,5 @@
 <hr>
 * FriishProduce Legacy (v0.0.1.0 to v0.26-beta)
 ** [[FriishProduce Legacy ‐ Setup|Setup]]
-** [[FriishProduce Legacy ‐ Injection|Injection]]
 ** [[FriishProduce Legacy ‐ Creating a WAD|Creating a WAD]]
+*** [[FriishProduce Legacy ‐ Supported Bases|Supported Bases]]
