@@ -22,4 +22,4 @@ The following rereleases use a special form of ROM compression, known as "ROMC":
 
 For these titles, a third-party ROMC compressor program is used to compress the original ROM. The emulator ROM, within the WAD, is stored as "romc" (not "rom") within the contents of the base WAD.
 <hr>
-Back to '''[[Injection]]'''
+Back to '''[[Target Consoles]]'''
