@@ -91,4 +91,4 @@ If you are using the Flash Placeholder, search for it at the MarioCube website >
 
 ***
 
-Proceed to **[Creating a WAD](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy-‐-Creating-a-WAD)**
+Back to **[Creating a WAD](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy-‐-Creating-a-WAD)**
