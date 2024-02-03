@@ -7,16 +7,10 @@ Most WADs store the ROM directly within the WAD as-is (raw format), although som
 Currently, FriishProduce only supports injecting HuCARD games. CD games support is planned but not implemented yet.
 
 ===SuperGrafx===
-The following Virtual Console bases can support SuperGrafx ROMs:
+Any games using the SuperGrafx hardware ([https://en.wikipedia.org/wiki/PC_Engine_SuperGrafx#Software view list]) should only be injected into the following base WADs:
 * Daimakaimura (JPN)
 * Darius Plus (JPN)
 
-Likewise, other games made for the SuperGrafx hardware ([https://en.wikipedia.org/wiki/PC_Engine_SuperGrafx#Software view list]) or that are enhanced when playing on SuperGrafx will ''only'' work with both of these bases, otherwise it will display a black screen. This includes the following titles other than the bases mentioned above:
-* 1941: Counter Attack
-* Aldynes: The Misson Code for Rage Crisis
-* Battle Ace<!-- * Daimakaimura (Ghouls 'n Ghosts) -->
-* Darius Alpha<!-- * Darius Plus -->
-* Madou King Granzort
-
+If injected into a non-SuperGrafx base, these games will display a black screen.
 <hr>
 Back to '''[[Platforms]]'''
