@@ -1,4 +1,5 @@
-The following subarticles discuss how ROM injection and compatibility is handled for each platform.
+The following subarticles discuss how ROM injection and compatibility is handled for each platform supported by FriishProduce.
+----
 * [[NES|NES/Famicom]]
 * [[SNES|SNES/Super Famicom]]
 * [[N64|Nintendo 64]]
