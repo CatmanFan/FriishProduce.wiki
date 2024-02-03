@@ -5,6 +5,7 @@
 ** [[FriishProduce Legacy ‐ Setup|Setup]]
 ** [[FriishProduce Legacy ‐ Creating a WAD|Creating a WAD]]
 *** [[FriishProduce Legacy ‐ Supported Bases|Supported Bases]]
+** [[FriishProduce Legacy ‐ Translation|Translation]]
 <hr>
 * ''[[FriishProduce v1.0]]'' ''(and above)''
 ** [[Setup]]
