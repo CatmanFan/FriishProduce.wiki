@@ -1,13 +1,9 @@
-## 1. Getting a base WAD
+## 1. Getting a base WAD and ROM
 <div align=center><img src="https://github.com/CatmanFan/FriishProduce/assets/30674270/3b91de6a-c781-4b1a-8c4e-056dbb472922" width=500 height=355 /></div><br>
 
 Open FriishProduce and select a target platform.<br>On the second page (*pictured above*), click the "+" button (*highlighted*) and browse for the WAD you're using. If it is supported by the database, then the WAD file will be copied to the bases folder (check **[Supported Bases](https://github.com/CatmanFan/FriishProduce/wiki/FriishProduce-Legacy-%E2%80%90-Supported-Bases)** for what is available).
 
-## 2. ROM & patch
-
-<div align=center><img src="https://github-production-user-asset-6210df.s3.amazonaws.com/30674270/301515500-aacc3300-24c2-4a7a-9940-5d7e8c91e89a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240201T131414Z&X-Amz-Expires=300&X-Amz-Signature=49004ca827e833cd46be8fe3608ab95552a3f67ada6e6b88f85944c63f46b47c&X-Amz-SignedHeaders=host&actor_id=30674270&key_id=0&repo_id=625060006" width=500 height=355 /></div><br>
-
-Assuming you have already imported a WAD to the bases list, click on the Browse button (*highlighted above*) and search for the ROM/disc image you want to inject.<br>If you're using a patch, check the checkbox above and likewise browse for the patch file.
+Assuming you have already imported a WAD to the bases list, click on the Browse button and search for the ROM/disc image you want to inject.<br>If you're using a patch, check the checkbox above and likewise browse for the patch file.
 
 ## 3. Banner (optional)
 
