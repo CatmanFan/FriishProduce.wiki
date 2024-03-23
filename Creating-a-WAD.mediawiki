@@ -1,7 +1,7 @@
-# Getting started
+### Getting started
 The menu strip above includes several icons for project functions to the top-left. This includes a button to browse for a ROM (the disc icon), an image (the photo icon), to save the project as a WAD file (the box icon), or to import ROM metadata from the LibRetro database (the LibRetro icon). You can also close the current project from this menu (this will discard all unsaved data). These can all also be accessed from the "Project" menu above the icons set.
 
-# Creating a project
+### Creating a project
 To start, go to the "File" menu on the top-left corner, then pick a console from the new project list.
 This will create a new WAD project, but you will need to open a ROM for the project to use before it can be enabled. To do this, click on the disc icon, and browse for your file.
 
@@ -9,7 +9,7 @@ Afterwards, you will need to also add an image (by clicking the photo icon and b
 
 Alternatively, you can use the LibRetro function to do all or part of this for you, which will supply relevant data from the LibRetro database depending on whether the ROM is listed there or not (some platforms such as Flash do not support this function).
 
-# Project settings & content options
+### Project settings & content options
 You can choose which base channel to use to inject into, and which region of said channel, or you can get a separate offline WAD file to use instead. Some VC bases may have different compatibility or more features than other VC bases.
 
 When selecting a ROM, in certain instances you can also optionally choose a patch file (*.ips/*.bps/*.xdelta). Clicking the Import patch checkbox in the ROM information section will open a browse file dialog where you can search for your desired patch file, after which it will be applied to the ROM itself when it's injected.
@@ -18,6 +18,6 @@ If you want to avoid using Virtual Console altogether, you can change the inject
 
 You can also edit some of the options which are also available, such as the interpolation mode of the image used, the WAD title ID, or the content options for the current injection method (clicking on the gear icon next to the methods list will open up a separate options menu). You can also change the WAD region to match that of your console, or make it region-free. This fixes any problems that may surface when launching the channel from the Wii Menu on a console that does not match its region (for example, the message "This channel cannot be used").
 
-# Saving to WAD
+### Saving to WAD
 Once you're done, click on the box icon and choose a location and/or filename to save your WAD to. If you are creating a forwarder, this will also create a separate ZIP file in the same path, which you will have to extract to your Wii SD or USB root (the WAD will not work otherwise).
 If you encounter any issues with the current version, please feel free to notify at the FriishProduce GitHub repo, or on its release thread on GBAtemp.
