@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Translation]]
 <hr>
 * ''[[FriishProduce Legacy]]''
 ** [[FriishProduce Legacy ‐ Setup|Setup]]
@@ -9,6 +8,8 @@
 <hr>
 * ''[[FriishProduce v1.0]]'' ''(and above)''
 ** [[Setup]]
+** [[Creating a WAD]]
+** [[Translation]]
 <hr>
 * [[Platforms]]
 ** [[NES|NES/Famicom]]
