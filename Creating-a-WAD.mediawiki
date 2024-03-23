@@ -1,9 +1,9 @@
 == Getting started ==
-The menu strip above includes several icons for project functions to the top-left. This includes a button to browse for a ROM (the disc icon), an image (the photo icon), to save the project as a WAD file (the box icon), or to import ROM metadata from the LibRetro database (the LibRetro icon). You can also close the current project from this menu (this will discard all unsaved data). These can all also be accessed from the "Project" menu above the icons set.
+The menu strip above includes several icons for project functions to the top-left. This includes a button to browse for a ROM (''the disc icon''), an image (''the photo icon''), to save the project as a WAD file (''the box icon''), or to import ROM metadata from the LibRetro database (''the LibRetro icon''). You can also close the current project from this menu (this will discard all unsaved data). These can all also be accessed from the "Project" menu above the icons set.
 
 == Creating a project ==
 To start, go to the "File" menu on the top-left corner, then pick a console from the new project list.
-This will create a new WAD project, but you will need to open a ROM for the project to use before it can be enabled. To do this, click on the disc icon, and browse for your file.
+This will create a new WAD project, but you will need to open a ROM for the project to use before it can be enabled. To do this, click on the disc icon at the top, and browse for your file.
 
 Afterwards, you will need to also add an image (by clicking the photo icon and browsing an image file). For most ROMs, the title screen image can be retrieved from TCRF.net, the [https://github.com/libretro/libretro-thumbnails LibRetro database], or Romhacking.net. You will also need to fill in the fields needed for the channel name, the full software title, year released and players supported for the banner display, and the savedata header title (if supported).
 
