@@ -1,1 +1,0 @@
-_The instructions for this page will be posted as soon as the VC manual template packages are publicly available. This will basically involve some HTML and image editing._
