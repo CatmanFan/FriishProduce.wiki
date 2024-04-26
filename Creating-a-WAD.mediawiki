@@ -10,15 +10,11 @@ Afterwards, you will need to also add an image (by clicking the photo icon and b
 Alternatively, you can use the LibRetro function to do all or part of this for you, which will supply relevant data from the LibRetro database depending on whether the ROM is listed there or not (some platforms such as Flash do not support this function).
 
 == Project settings & content options ==
-You can choose which base channel to use to inject into, and which region of said channel, or you can get a separate offline WAD file to use instead. Some VC bases may have different compatibility or more features than other VC bases.
-
-When selecting a ROM, in certain instances you can also optionally choose a patch file (*.ips/*.bps/*.xdelta). Clicking the Import patch checkbox in the ROM information section will open a browse file dialog where you can search for your desired patch file, after which it will be applied to the ROM itself when it's injected.
-
-You can also import a [[VC Manuals|custom VC manual with edited HTML and/or image files]] tailed to your game.
-
-If you want to avoid using Virtual Console altogether, you can change the injection method and use an emulator forwarder instead in the content options section.
-
-You can also edit some of the options which are also available, such as the interpolation mode of the image used, the WAD title ID, or the content options for the current injection method (clicking on the gear icon next to the methods list will open up a separate options menu). You can also change the WAD region to match that of your console, or make it region-free. This fixes any problems that may surface when launching the channel from the Wii Menu on a console that does not match its region (for example, the message "This channel cannot be used").
+* You can choose which base channel to use to inject into, and which region of said channel, or you can get a separate offline WAD file to use instead. Some VC bases may have different compatibility or more features than other VC bases.
+* When selecting a ROM, in certain instances you can also optionally choose a patch file (*.ips/*.bps/*.xdelta). Clicking the Import patch checkbox in the ROM information section will open a browse file dialog where you can search for your desired patch file, after which it will be applied to the ROM itself when it's injected.
+* You can also edit some of the options which are also available, such as the interpolation mode of the image used, the WAD title ID, or the content options for the current injection method (clicking on the gear icon next to the methods list will open up a separate options menu). You can also change the WAD region to match that of your console, or make it region-free. This fixes any problems that may surface when launching the channel from the Wii Menu on a console that does not match its region (for example, the message "This channel cannot be used").
+* You can also import a [[VC Manuals|custom VC manual with edited HTML and/or image files]] tailed to your game.
+* If you want to avoid using Virtual Console altogether, you can change the injection method and use an emulator forwarder instead in the content options section.
 
 == Saving to WAD ==
 Once you're done, click on the box icon and choose a location and/or filename to save your WAD to. If you are creating a forwarder, this will also create a separate ZIP file in the same path, which you will have to extract to your Wii SD or USB root (the WAD will not work otherwise).
