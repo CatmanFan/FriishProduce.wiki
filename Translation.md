@@ -8,6 +8,8 @@ Currently, the language metadata is stored as follows, at the top of the languag
 
 You can modify the remainder of the strings both using the original English text and the left-side ID of the string as references.
 
+**Please note that as there are constant major changes still being made, the original English strings list may be subject to periodic changes.**
+
 ***
 
 * If you would like to contribute your translation here, please feel free to send in your JSON [as a pull request](https://github.com/CatmanFan/FriishProduce/pulls).
