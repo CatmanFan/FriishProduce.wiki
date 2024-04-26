@@ -3,6 +3,7 @@
 * ''[[FriishProduce v1.0]]'' ''(and above)''
 ** [[Setup]]
 ** [[Creating a WAD]]
+*** [[VC Manuals]]
 ** [[Translation]]
 <hr>
 * ''[[FriishProduce Legacy]]''
