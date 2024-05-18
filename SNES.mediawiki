@@ -1,7 +1,7 @@
 ==Virtual Console==
 Most WADs store the ROM directly within the WAD as-is (raw format), although some others, such as Super Mario RPG, use a compressed format such as LZ77 for the ROM file. In these cases, an application to compress the ROM needs to be provided (WWCXTool for example).
 
-Any games using the Super FX chip ([https://en.wikipedia.org/wiki/Super_FX#List_of_games view list]) will '''NOT''' work when injected into the official SNES VC emulator. This includes the following titles:
+Any games using the '''Super FX''' chip ([https://en.wikipedia.org/wiki/Super_FX#List_of_games view list]) will '''NOT''' work when injected into the official SNES VC emulator. This includes the following titles:
 * Dirt Racer
 * Dirt Trax FX
 * Doom
@@ -12,10 +12,9 @@ Any games using the Super FX chip ([https://en.wikipedia.org/wiki/Super_FX#List_
 * Vortex
 * Winter Gold
 
-For any games using the SA-1 chip ([https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips#List_of_Super_NES_games_with_enhancement_chips view list]), these should only be injected on these base WADs:
-
+For any games using the '''SA-1''' chip ([https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips#List_of_Super_NES_games_with_enhancement_chips view list]), these should only be injected on these base WADs:
 * Super Mario RPG: Legend of the Seven Stars
 * Kirby's Dream Land 3
-* Kirby Super Star
+* Kirby Super Star/Kirby's Fun Pak
 <hr>
 Back to '''[[Platforms]]'''
